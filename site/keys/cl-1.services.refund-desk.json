@@ -1,0 +1,17 @@
+{
+  "agent": "cl-1.services.refund-desk@dinis",
+  "session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
+  "status": "active",
+  "fingerprint": "sha256:25644ce00efdb03c",
+  "signing_fingerprint": "sha256:897dca8225e204da",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEmWEoaOz6Fapm91V6wShK1rUDiJnhN7kY6OCf2mQKAi0pyvRPm5HUK8P9nQj2P80RRC9FfXS/EtcSHqsUCFXsY=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA3LABMK3RavBB/8S0XX7h\nLq8psXvbkPTBkYaZsRwSMb+c5zpFDK4FOJnWRyCrNSMT35eBKYpDz+/tbZkuV3lm\ntuSyt19lbYiRflJS+hRpqV92JqzwLf1OxmQBzhaTbZM2hxAPpD//oKU8v13YgLhH\n2BsCjICoP9a7+M2cDHWa3DXZwRzfv4vtvpEHr1ELuwFdlDiXIBG3GTmPspCjfx/9\n2GwM/cg7ByPpj/k2i0ncv0PJiilt/OW5lKZpS3Y9sAWZ1rxiNxbvB7oJSxmB6o51\nA/OCxOCx4iRzEl9/hSXo53TaIsaUCkJmoKGHsM5HMen9ZBno+KK0by2gJ9i5eX7p\nfFJeAcK9qPJV7yLpvJDedCpYsKgU/0rGGmmHP3WzrFimD8hybUYrH59XvimuTyhZ\n84b8AeYTXKWPMykkk6HIpxeCz8srOBLSpp24e9NYIAbbqvrPO6ppEEh/drLE+/3K\nF9QGsNEEYEPCkUe9sgmUmhHUTAcmd8FgQxXvdtDDdiok7dX7Ui1e/Y9i2zGN/QnN\nU/P4y5oZNbqCwkbwPZjBN9IhyV3iPRXGAZCGlRbV4fUrh8HnTC3mOa3EqzDa2Sa4\ngy7yknUlkTEkzIOe/RV02Mr8g2c23uGXUDeBH1sMhnb5Fs2QU5+iZut1W0nUV2rF\ntEndAqAi9mQoGK54INFpcTkCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAESZYSho7PoVqmb3VXrBKErWtQOIme\nE3uRjo4J/aZAoCLSnK9E+bkdQrw/2dCPY/zRFEL0V9dL8S1xIeqxQIVexg==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-1-services-refund-desk-sovereignwebsite",
+    "fingerprint": "sha256:25644ce00efdb03c",
+    "signing_fingerprint": "sha256:897dca8225e204da"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
